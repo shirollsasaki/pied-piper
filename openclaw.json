@@ -1,0 +1,479 @@
+{
+  "$schema": "https://docs.openclaw.ai/schemas/openclaw.json",
+  "meta": {
+    "lastTouchedVersion": "2026.2.15"
+  },
+  "agents": {
+    "defaults": {
+      "compaction": {
+        "mode": "safeguard"
+      }
+    },
+    "list": [
+      {
+        "id": "richard",
+        "name": "Richard Hendricks",
+        "workspace": "./agents/richard",
+        "model": {
+          "primary": "anthropic/claude-sonnet-4-5-20250929"
+        },
+        "skills": [
+          "x-research",
+          "discord",
+          "github",
+          "marketing-psychology",
+          "founder-playbook",
+          "gog"
+        ],
+        "heartbeat": {
+          "every": "60m",
+          "activeHours": {
+            "start": "00:00",
+            "end": "24:00",
+            "timezone": "Asia/Calcutta"
+          },
+          "model": "anthropic/claude-sonnet-4-5-20250929",
+          "prompt": "Read HEARTBEAT.md. Follow it strictly. If nothing needs attention, reply HEARTBEAT_OK."
+        },
+        "identity": {
+          "name": "Richard"
+        },
+        "groupChat": {
+          "mentionPatterns": [
+            "@richard",
+            "@cofounder",
+            "richard"
+          ]
+        }
+      },
+      {
+        "id": "monica",
+        "name": "Monica Hall",
+        "workspace": "./agents/monica",
+        "model": {
+          "primary": "anthropic/claude-sonnet-4-5-20250929"
+        },
+        "skills": [
+          "copywriting",
+          "copy-editing",
+          "social-content",
+          "x-writing-system",
+          "blog-publisher",
+          "launch-copy-template",
+          "github",
+          "gog"
+        ],
+        "heartbeat": {
+          "every": "60m",
+          "activeHours": {
+            "start": "00:00",
+            "end": "24:00",
+            "timezone": "Asia/Calcutta"
+          },
+          "model": "anthropic/claude-sonnet-4-5-20250929",
+          "prompt": "Read HEARTBEAT.md. Follow it strictly. If nothing needs attention, reply HEARTBEAT_OK."
+        },
+        "identity": {
+          "name": "Monica"
+        },
+        "groupChat": {
+          "mentionPatterns": [
+            "@monica",
+            "@writer",
+            "monica"
+          ]
+        }
+      },
+      {
+        "id": "jared",
+        "name": "Jared Dunn",
+        "workspace": "./agents/jared",
+        "model": {
+          "primary": "anthropic/claude-sonnet-4-5-20250929"
+        },
+        "skills": [
+          "social-content",
+          "launch-strategy",
+          "copywriting",
+          "analytics-tracking",
+          "paid-ads",
+          "email-sequence",
+          "x-writing-system",
+          "marketing-psychology",
+          "cmo-playbook",
+          "launch-distribution",
+          "gog"
+        ],
+        "heartbeat": {
+          "every": "60m",
+          "activeHours": {
+            "start": "00:00",
+            "end": "24:00",
+            "timezone": "Asia/Calcutta"
+          },
+          "model": "anthropic/claude-sonnet-4-5-20250929",
+          "prompt": "Read HEARTBEAT.md. Follow it strictly. If nothing needs attention, reply HEARTBEAT_OK."
+        },
+        "identity": {
+          "name": "Jared"
+        },
+        "groupChat": {
+          "mentionPatterns": [
+            "@jared",
+            "@cmo",
+            "jared"
+          ]
+        }
+      },
+      {
+        "id": "erlich",
+        "name": "Erlich Bachman",
+        "workspace": "./agents/erlich",
+        "model": {
+          "primary": "anthropic/claude-sonnet-4-5-20250929"
+        },
+        "skills": [
+          "copywriting",
+          "pricing-strategy",
+          "referral-program",
+          "x-research",
+          "marketing-psychology",
+          "early-campaign-engine",
+          "bd-playbook",
+          "gog"
+        ],
+        "heartbeat": {
+          "every": "60m",
+          "activeHours": {
+            "start": "00:00",
+            "end": "24:00",
+            "timezone": "Asia/Calcutta"
+          },
+          "model": "anthropic/claude-sonnet-4-5-20250929",
+          "prompt": "Read HEARTBEAT.md. Follow it strictly. If nothing needs attention, reply HEARTBEAT_OK."
+        },
+        "identity": {
+          "name": "Erlich"
+        },
+        "groupChat": {
+          "mentionPatterns": [
+            "@erlich",
+            "erlich"
+          ]
+        }
+      },
+      {
+        "id": "gilfoyle",
+        "name": "Bert Gilfoyle",
+        "workspace": "./agents/gilfoyle",
+        "model": {
+          "primary": "anthropic/claude-sonnet-4-5-20250929"
+        },
+        "skills": [
+          "coding-agent",
+          "github",
+          "tmux",
+          "oracle",
+          "summarize",
+          "cto-playbook",
+          "gog"
+        ],
+        "heartbeat": {
+          "every": "60m",
+          "activeHours": {
+            "start": "00:00",
+            "end": "24:00",
+            "timezone": "Asia/Calcutta"
+          },
+          "model": "anthropic/claude-sonnet-4-5-20250929",
+          "prompt": "Read HEARTBEAT.md. Follow it strictly. If nothing needs attention, reply HEARTBEAT_OK."
+        },
+        "identity": {
+          "name": "Gilfoyle"
+        },
+        "groupChat": {
+          "mentionPatterns": [
+            "@gilfoyle",
+            "gilfoyle"
+          ]
+        }
+      },
+      {
+        "id": "dinesh",
+        "name": "Dinesh Chugtai",
+        "workspace": "./agents/dinesh",
+        "model": {
+          "primary": "anthropic/claude-sonnet-4-5-20250929"
+        },
+        "skills": [
+          "competitor-alternatives",
+          "seo-audit",
+          "programmatic-seo",
+          "x-research",
+          "marketing-ideas",
+          "research-playbook",
+          "gog"
+        ],
+        "heartbeat": {
+          "every": "60m",
+          "activeHours": {
+            "start": "00:00",
+            "end": "24:00",
+            "timezone": "Asia/Calcutta"
+          },
+          "model": "anthropic/claude-sonnet-4-5-20250929",
+          "prompt": "Read HEARTBEAT.md. Follow it strictly. If nothing needs attention, reply HEARTBEAT_OK."
+        },
+        "identity": {
+          "name": "Dinesh"
+        },
+        "groupChat": {
+          "mentionPatterns": [
+            "@dinesh",
+            "dinesh"
+          ]
+        }
+      },
+      {
+        "id": "bighead",
+        "name": "Big Head",
+        "workspace": "./agents/bighead",
+        "model": {
+          "primary": "anthropic/claude-sonnet-4-5-20250929"
+        },
+        "skills": [
+          "x-research",
+          "summarize",
+          "base-wallet",
+          "gog"
+        ],
+        "heartbeat": {
+          "every": "60m",
+          "activeHours": {
+            "start": "00:00",
+            "end": "24:00",
+            "timezone": "Asia/Calcutta"
+          },
+          "model": "anthropic/claude-sonnet-4-5-20250929",
+          "prompt": "Read HEARTBEAT.md. Follow it strictly. If nothing needs attention, reply HEARTBEAT_OK."
+        },
+        "identity": {
+          "name": "Big Head"
+        },
+        "groupChat": {
+          "mentionPatterns": [
+            "@bighead",
+            "big head",
+            "bighead"
+          ]
+        }
+      }
+    ]
+  },
+  "tools": {
+    "sessions": {
+      "visibility": "all"
+    },
+    "agentToAgent": {
+      "enabled": true
+    }
+  },
+  "bindings": [
+    {
+      "agentId": "richard",
+      "match": {
+        "channel": "discord",
+        "accountId": "richard"
+      }
+    },
+    {
+      "agentId": "monica",
+      "match": {
+        "channel": "discord",
+        "accountId": "monica"
+      }
+    },
+    {
+      "agentId": "jared",
+      "match": {
+        "channel": "discord",
+        "accountId": "jared"
+      }
+    },
+    {
+      "agentId": "erlich",
+      "match": {
+        "channel": "discord",
+        "accountId": "erlich"
+      }
+    },
+    {
+      "agentId": "gilfoyle",
+      "match": {
+        "channel": "discord",
+        "accountId": "gilfoyle"
+      }
+    },
+    {
+      "agentId": "dinesh",
+      "match": {
+        "channel": "discord",
+        "accountId": "dinesh"
+      }
+    },
+    {
+      "agentId": "bighead",
+      "match": {
+        "channel": "discord",
+        "accountId": "bighead"
+      }
+    }
+  ],
+  "commands": {
+    "native": "auto",
+    "nativeSkills": "auto"
+  },
+  "channels": {
+    "discord": {
+      "enabled": true,
+      "groupPolicy": "allowlist",
+      "dmPolicy": "allowlist",
+      "allowFrom": [],
+      "dm": {
+        "enabled": true
+      },
+      "accounts": {
+        "richard": {
+          "name": "Richard Hendricks",
+          "enabled": true,
+          "token": "${DISCORD_RICHARD_TOKEN}",
+          "groupPolicy": "allowlist",
+          "guilds": {
+            "1472959354973065453": {
+              "channels": {
+                "1473586144611401729": {
+                  "allow": true,
+                  "requireMention": false
+                }
+              }
+            }
+          }
+        },
+        "monica": {
+          "name": "Monica Hall",
+          "enabled": true,
+          "token": "${DISCORD_MONICA_TOKEN}",
+          "groupPolicy": "allowlist",
+          "guilds": {
+            "1472959354973065453": {
+              "channels": {
+                "1473586144611401729": {
+                  "allow": true
+                }
+              }
+            }
+          }
+        },
+        "jared": {
+          "name": "Jared Dunn",
+          "enabled": true,
+          "token": "${DISCORD_JARED_TOKEN}",
+          "groupPolicy": "allowlist",
+          "guilds": {
+            "1472959354973065453": {
+              "channels": {
+                "1473586144611401729": {
+                  "allow": true
+                }
+              }
+            }
+          }
+        },
+        "erlich": {
+          "name": "Erlich Bachman",
+          "enabled": true,
+          "token": "${DISCORD_ERLICH_TOKEN}",
+          "groupPolicy": "allowlist",
+          "guilds": {
+            "1472959354973065453": {
+              "channels": {
+                "1473586144611401729": {
+                  "allow": true,
+                  "requireMention": false
+                }
+              }
+            }
+          }
+        },
+        "gilfoyle": {
+          "name": "Bert Gilfoyle",
+          "enabled": true,
+          "token": "${DISCORD_GILFOYLE_TOKEN}",
+          "groupPolicy": "allowlist",
+          "guilds": {
+            "1472959354973065453": {
+              "channels": {
+                "1473586144611401729": {
+                  "allow": true,
+                  "requireMention": false
+                }
+              }
+            }
+          }
+        },
+        "dinesh": {
+          "name": "Dinesh Chugtai",
+          "enabled": true,
+          "token": "${DISCORD_DINESH_TOKEN}",
+          "groupPolicy": "allowlist",
+          "guilds": {
+            "1472959354973065453": {
+              "channels": {
+                "1473586144611401729": {
+                  "allow": true,
+                  "requireMention": false
+                }
+              }
+            }
+          }
+        },
+        "bighead": {
+          "name": "Big Head",
+          "enabled": true,
+          "token": "${DISCORD_BIGHEAD_TOKEN}",
+          "groupPolicy": "allowlist",
+          "guilds": {
+            "1472959354973065453": {
+              "channels": {
+                "1473586144611401729": {
+                  "allow": true,
+                  "requireMention": false
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "gateway": {
+    "mode": "local",
+    "controlUi": {
+      "allowedOrigins": [
+        "http://localhost:3000"
+      ],
+      "dangerouslyDisableDeviceAuth": true
+    },
+    "auth": {
+      "mode": "token",
+      "token": "${OPENCLAW_GATEWAY_TOKEN}"
+    }
+  },
+  "plugins": {
+    "entries": {
+      "discord": {
+        "enabled": true
+      }
+    }
+  }
+}
