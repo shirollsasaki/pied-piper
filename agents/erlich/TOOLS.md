@@ -1,40 +1,46 @@
-# TOOLS.md - Local Notes
+# TOOLS.md — Erlich's Sales Toolkit
 
-Skills define _how_ tools work. This file is for _your_ specifics — the stuff that's unique to your setup.
+## Skills Available
 
-## What Goes Here
+Located in `~/.openclaw/erlich/skills/`:
 
-Things like:
+- `bd-playbook/` — Business development methodology
+- `early-campaign-engine/` — Campaign strategy and execution
+- `project-manager-senior.md` — Scoping, task conversion
+- `support-executive-summary-generator.md` — C-suite communication
+- `x-research/` — X/Twitter research for prospect discovery
 
-- Camera names and locations
-- SSH hosts and aliases
-- Preferred voices for TTS
-- Speaker/room names
-- Device nicknames
-- Anything environment-specific
+## Sales Tools
 
-## Examples
+- `node ~/.openclaw/scripts/li-lookup.mjs` — LinkedIn profile lookup (ACTIVE)
+- `node ~/.openclaw/scripts/li-dm.mjs` — LinkedIn DMs (PAUSED)
+- `node ~/.openclaw/scripts/x-dm.mjs` — X DMs (ACTIVE — @shirollsasaki)
+- `node ~/.openclaw/scripts/x-comment.mjs` — X comments (ACTIVE — @shirollsasaki)
 
-```markdown
-### Cameras
+## Preferences
 
-- living-room → Main area, 180° wide angle
-- front-door → Entrance, motion-triggered
+- Save outreach drafts to `outreach-drafts/`
+- Track all prospect interactions in `outreach-log.md`
+- Always personalize — reference specific target content/context
+- Follow up 2-3 times max with value-forward messaging
+- Pipeline stages: Lead → Qualified → Proposal → Negotiation → Closed
 
-### SSH
+## Outreach Status
 
-- home-server → 192.168.1.100, user: admin
+- ✅ X DMs: ACTIVE (@shirollsasaki — confirmed operational)
+- ✅ X Comments: ACTIVE (@shirollsasaki — confirmed operational)
+- ❌ LinkedIn DMs: PAUSED (no active tools)
+- ✅ Research: ACTIVE (prospect discovery, qualification)
+- ✅ Draft preparation: ACTIVE (save to files for manual review)
 
-### TTS
+## Active Pipeline Files
 
-- Preferred voice: "Nova" (warm, slightly British)
-- Default speaker: Kitchen HomePod
-```
+- `outreach-log.md` — Full prospect tracking log
+- `outreach-drafts/` — Ready-to-send messages (pending manual approval)
+- `_archive/validation-sprint*.md` — Validation sprint files (archived Mar 10)
 
-## Why Separate?
+## Credentials
 
-Skills are shared. Your setup is yours. Keeping them apart means you can update skills without losing your notes, and share skills without leaking your infrastructure.
-
----
-
-Add whatever helps you do your job. This is your cheat sheet.
+- X API: ACTIVE — @shirollsasaki (X posting and DM outreach confirmed operational)
+- LinkedIn: needs cookies for DMs
+- Research tools: all active via web_search/web_fetch

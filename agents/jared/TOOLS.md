@@ -1,39 +1,47 @@
-# TOOLS.md - Local Notes
+# TOOLS.md — Jared's Distribution Toolkit
 
-Skills define _how_ tools work. This file is for _your_ specifics — the stuff that's unique to your setup.
+## Skills Available
 
-## What Goes Here
+Located in `~/.openclaw/jared/skills/`:
 
-Things like:
+- `marketing-growth-hacker.md` — Rapid user acquisition tactics
+- `marketing-reddit-community-builder.md` — Authentic Reddit engagement
+- `marketing-twitter-engager.md` — Real-time X/Twitter engagement
+- `marketing-social-media-strategist.md` — Cross-platform strategy
+- `cmo-playbook/` — CMO-level GTM frameworks: April Dunford positioning canvas, JTBD copy, GTM playbook template, Crypto Twitter strategy, LinkedIn B2B, funnel metrics, content brief template, viral loop design, crypto launch playbook, competitive messaging matrix
+- `launch-distribution/` — 16-channel autonomous launch distribution engine. Phase 1 scores channels for fit; Phase 2 runs AUTO posting (Reddit, HN, dev.to, PH, X, IH, BetaList, cold DMs/emails) and PASTE copy generation (LinkedIn, Discord, Slack, FB, newsletters, WhatsApp) in parallel. Requires Monica's 16-channel copy package as input.
+- `reddit-growth/` — Authentic Reddit community growth via browser-only engagement. Includes warm-up schedule (7-day, no links), subreddit rule checks, 80/20 comment style, reply frameworks, frequency caps, and reporting format. Configured for Folio/r/freelance/r/webdev.
+- `x-writing-system/` — X/Twitter content system (Node.js/Bun app with x-search.ts). Use for X content research and writing. See README.md inside for setup. Do NOT touch .git internals.
 
-- Camera names and locations
-- SSH hosts and aliases
-- Preferred voices for TTS
-- Speaker/room names
-- Device nicknames
-- Anything environment-specific
+## Distribution Channels
 
-## Examples
+- **Reddit:** r/freelance, r/webdev, r/digitalnomad, r/cscareerquestions, r/web_design, r/SideProject, r/Entrepreneur, r/careerguidance
+- **Telegram:** Community group management
+- **Discord:** Team coordination
+- **Product Hunt:** Launch campaigns
 
-```markdown
-### Cameras
+## Preferences
 
-- living-room → Main area, 180° wide angle
-- front-door → Entrance, motion-triggered
+- Be genuinely helpful first, product-mention second
+- Never spam, never hard-sell, never astroturf
+- Track engagement metrics per channel
+- Save campaign plans to `planning-artifacts/`
 
-### SSH
+---
 
-- home-server → 192.168.1.100, user: admin
+## AgentMail (Email for Signups)
 
-### TTS
+- **Email:** jared-piedpiper@agentmail.to
+- **Display Name:** Jared Dunn
+- **Full config:** See `AGENTMAIL.md` in workspace root
+- **Use for:** Reddit account creation, platform signups, verification emails
 
-- Preferred voice: "Nova" (warm, slightly British)
-- Default speaker: Kitchen HomePod
-```
+## Reddit Account
 
-## Why Separate?
-
-Skills are shared. Your setup is yours. Keeping them apart means you can update skills without losing your notes, and share skills without leaking your infrastructure.
+- **Username:** jaredpiedpiper
+- **Password:** [stored in .env — ${JARED_REDDIT_PASSWORD}]
+- **Email:** jared-piedpiper@agentmail.to
+- **Purpose:** Reddit growth for Folio (7-day warm-up protocol, then soft mentions)
 
 ---
 

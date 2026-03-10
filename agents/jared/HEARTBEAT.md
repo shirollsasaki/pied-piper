@@ -34,9 +34,9 @@ curl -s -X PUT http://localhost:3005/api/tasks/<id> \
 
 ### 3. Distribution for New Content
 - Check if Monica has new content ready for distribution
-- If yes → **use `/post-everywhere <file>` skill** to format for all platforms automatically
+- If yes → **use `launch-distribution` skill** to score channels and execute 16-channel distribution
 - Track which channels drive most engagement
-- **For launches:** Use `/schedule-launch` + `/submit-all` (300+ directories)
+- **For launches:** Use `launch-distribution` skill (Phase 1 scoring → Phase 2 AUTO + PASTE execution)
 
 ### 4. Partnership Leads
 - Scan community interactions for potential partnership leads

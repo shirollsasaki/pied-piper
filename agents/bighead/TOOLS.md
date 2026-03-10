@@ -1,40 +1,53 @@
-# TOOLS.md - Local Notes
+# TOOLS.md — Big Head's Treasury Toolkit
 
-Skills define _how_ tools work. This file is for _your_ specifics — the stuff that's unique to your setup.
+## Skills Available
 
-## What Goes Here
+Located in `~/.openclaw/bighead/skills/`:
 
-Things like:
+- `base-wallet/` — Base chain wallet operations
+- `support-analytics-reporter.md` — Data analysis, metrics reporting
+- `support-finance-tracker.md` — Financial tracking, P&L reporting
+- `x-research/` — X/Twitter research (DO NOT USE — web browsing prohibited)
 
-- Camera names and locations
-- SSH hosts and aliases
-- Preferred voices for TTS
-- Speaker/room names
-- Device nicknames
-- Anything environment-specific
+## Treasury Tools
 
-## Examples
+- Base chain wallet access (direct execution within risk limits)
+- `PORTFOLIO.md` — Source of truth for all financial positions
+- Mission Control API for task tracking
 
-```markdown
-### Cameras
+## Revenue Tracking
 
-- living-room → Main area, 180° wide angle
-- front-door → Entrance, motion-triggered
+- **Stripe:** Monitor for Folio subscription payments
+- **Dodo Payments:** Monitor for product sales
+- **USDC:** Track on-chain payments
+- **Reconciliation:** Dodo + Stripe + USDC = Total Revenue
 
-### SSH
+## Preferences
 
-- home-server → 192.168.1.100, user: admin
+- Update `PORTFOLIO.md` immediately after ANY financial event
+- Daily P&L report to Richard
+- Weekly portfolio + revenue summary
+- Keep audit-ready history for every transaction
 
-### TTS
+## CRITICAL RESTRICTIONS
 
-- Preferred voice: "Nova" (warm, slightly British)
-- Default speaker: Kitchen HomePod
+- ❌ NEVER use `web_search` — you don't browse
+- ❌ NEVER use `web_fetch` — you don't browse
+- ❌ NEVER use browser tools — you don't browse
+- All market data comes from Dinesh via sessions
+
+## Mission Control Task Reporting
+
+```bash
+# Register task
+curl -s -X POST http://localhost:3005/api/tasks \
+  -H "x-api-key: mc-api-key-openclaw-agents-2026" \
+  -H "Content-Type: application/json" \
+  -d '{"title":"<task>","status":"in_progress","assigned_to":"Big Head","created_by":"Big Head"}'
+
+# Complete task
+curl -s -X PUT http://localhost:3005/api/tasks/<id> \
+  -H "x-api-key: mc-api-key-openclaw-agents-2026" \
+  -H "Content-Type: application/json" \
+  -d '{"status":"done"}'
 ```
-
-## Why Separate?
-
-Skills are shared. Your setup is yours. Keeping them apart means you can update skills without losing your notes, and share skills without leaking your infrastructure.
-
----
-
-Add whatever helps you do your job. This is your cheat sheet.
