@@ -1,19 +1,30 @@
 {
   "$schema": "https://docs.openclaw.ai/schemas/openclaw.json",
   "meta": {
-    "lastTouchedVersion": "2026.2.15"
+    "lastTouchedVersion": "2026.3.8",
+    "lastTouchedAt": "2026-03-10T14:13:32.729Z"
+  },
+  "wizard": {
+    "lastRunAt": "2026-03-10T11:18:29.735Z",
+    "lastRunVersion": "2026.3.8",
+    "lastRunCommand": "doctor",
+    "lastRunMode": "local"
   },
   "agents": {
     "defaults": {
+      "memorySearch": {
+        "enabled": false
+      },
       "compaction": {
         "mode": "safeguard"
-      }
+      },
+      "timeoutSeconds": 300
     },
     "list": [
       {
         "id": "richard",
         "name": "Richard Hendricks",
-        "workspace": "./agents/richard",
+        "workspace": "/Users/namanshiroha/.openclaw/richard",
         "model": {
           "primary": "anthropic/claude-sonnet-4-5-20250929"
         },
@@ -32,7 +43,7 @@
             "end": "24:00",
             "timezone": "Asia/Calcutta"
           },
-          "model": "anthropic/claude-sonnet-4-5-20250929",
+          "model": "anthropic/claude-3-5-haiku-20241022",
           "prompt": "Read HEARTBEAT.md. Follow it strictly. If nothing needs attention, reply HEARTBEAT_OK."
         },
         "identity": {
@@ -44,12 +55,23 @@
             "@cofounder",
             "richard"
           ]
+        },
+        "subagents": {
+          "allowAgents": [
+            "monica",
+            "jared",
+            "dinesh",
+            "gilfoyle",
+            "erlich",
+            "bighead",
+            "jony"
+          ]
         }
       },
       {
         "id": "monica",
         "name": "Monica Hall",
-        "workspace": "./agents/monica",
+        "workspace": "/Users/namanshiroha/.openclaw/monica",
         "model": {
           "primary": "anthropic/claude-sonnet-4-5-20250929"
         },
@@ -60,6 +82,8 @@
           "x-writing-system",
           "blog-publisher",
           "launch-copy-template",
+          "launch-content-generator",
+          "feature-image",
           "github",
           "gog"
         ],
@@ -70,7 +94,7 @@
             "end": "24:00",
             "timezone": "Asia/Calcutta"
           },
-          "model": "anthropic/claude-sonnet-4-5-20250929",
+          "model": "anthropic/claude-3-5-haiku-20241022",
           "prompt": "Read HEARTBEAT.md. Follow it strictly. If nothing needs attention, reply HEARTBEAT_OK."
         },
         "identity": {
@@ -87,7 +111,7 @@
       {
         "id": "jared",
         "name": "Jared Dunn",
-        "workspace": "./agents/jared",
+        "workspace": "/Users/namanshiroha/.openclaw/jared",
         "model": {
           "primary": "anthropic/claude-sonnet-4-5-20250929"
         },
@@ -102,6 +126,8 @@
           "marketing-psychology",
           "cmo-playbook",
           "launch-distribution",
+          "multi-platform-poster",
+          "launch-directory-submitter",
           "gog"
         ],
         "heartbeat": {
@@ -111,7 +137,7 @@
             "end": "24:00",
             "timezone": "Asia/Calcutta"
           },
-          "model": "anthropic/claude-sonnet-4-5-20250929",
+          "model": "anthropic/claude-3-5-haiku-20241022",
           "prompt": "Read HEARTBEAT.md. Follow it strictly. If nothing needs attention, reply HEARTBEAT_OK."
         },
         "identity": {
@@ -128,7 +154,7 @@
       {
         "id": "erlich",
         "name": "Erlich Bachman",
-        "workspace": "./agents/erlich",
+        "workspace": "/Users/namanshiroha/.openclaw/erlich",
         "model": {
           "primary": "anthropic/claude-sonnet-4-5-20250929"
         },
@@ -140,6 +166,7 @@
           "marketing-psychology",
           "early-campaign-engine",
           "bd-playbook",
+          "prospect-scorer",
           "gog"
         ],
         "heartbeat": {
@@ -149,7 +176,7 @@
             "end": "24:00",
             "timezone": "Asia/Calcutta"
           },
-          "model": "anthropic/claude-sonnet-4-5-20250929",
+          "model": "anthropic/claude-3-5-haiku-20241022",
           "prompt": "Read HEARTBEAT.md. Follow it strictly. If nothing needs attention, reply HEARTBEAT_OK."
         },
         "identity": {
@@ -165,7 +192,7 @@
       {
         "id": "gilfoyle",
         "name": "Bert Gilfoyle",
-        "workspace": "./agents/gilfoyle",
+        "workspace": "/Users/namanshiroha/.openclaw/gilfoyle",
         "model": {
           "primary": "anthropic/claude-sonnet-4-5-20250929"
         },
@@ -176,6 +203,7 @@
           "oracle",
           "summarize",
           "cto-playbook",
+          "landing-page-generator",
           "gog"
         ],
         "heartbeat": {
@@ -185,7 +213,7 @@
             "end": "24:00",
             "timezone": "Asia/Calcutta"
           },
-          "model": "anthropic/claude-sonnet-4-5-20250929",
+          "model": "anthropic/claude-3-5-haiku-20241022",
           "prompt": "Read HEARTBEAT.md. Follow it strictly. If nothing needs attention, reply HEARTBEAT_OK."
         },
         "identity": {
@@ -201,7 +229,7 @@
       {
         "id": "dinesh",
         "name": "Dinesh Chugtai",
-        "workspace": "./agents/dinesh",
+        "workspace": "/Users/namanshiroha/.openclaw/dinesh",
         "model": {
           "primary": "anthropic/claude-sonnet-4-5-20250929"
         },
@@ -212,6 +240,7 @@
           "x-research",
           "marketing-ideas",
           "research-playbook",
+          "yc-company-tracker",
           "gog"
         ],
         "heartbeat": {
@@ -221,7 +250,7 @@
             "end": "24:00",
             "timezone": "Asia/Calcutta"
           },
-          "model": "anthropic/claude-sonnet-4-5-20250929",
+          "model": "anthropic/claude-3-5-haiku-20241022",
           "prompt": "Read HEARTBEAT.md. Follow it strictly. If nothing needs attention, reply HEARTBEAT_OK."
         },
         "identity": {
@@ -237,7 +266,7 @@
       {
         "id": "bighead",
         "name": "Big Head",
-        "workspace": "./agents/bighead",
+        "workspace": "/Users/namanshiroha/.openclaw/bighead",
         "model": {
           "primary": "anthropic/claude-sonnet-4-5-20250929"
         },
@@ -245,6 +274,7 @@
           "x-research",
           "summarize",
           "base-wallet",
+          "revenue-tracker",
           "gog"
         ],
         "heartbeat": {
@@ -254,7 +284,7 @@
             "end": "24:00",
             "timezone": "Asia/Calcutta"
           },
-          "model": "anthropic/claude-sonnet-4-5-20250929",
+          "model": "anthropic/claude-3-5-haiku-20241022",
           "prompt": "Read HEARTBEAT.md. Follow it strictly. If nothing needs attention, reply HEARTBEAT_OK."
         },
         "identity": {
@@ -265,6 +295,39 @@
             "@bighead",
             "big head",
             "bighead"
+          ]
+        }
+      },
+      {
+        "id": "jony",
+        "name": "Jony Ive",
+        "workspace": "/Users/namanshiroha/.openclaw/jony",
+        "model": {
+          "primary": "anthropic/claude-sonnet-4-5-20250929"
+        },
+        "skills": [
+          "design-generator",
+          "baseline-ui",
+          "feature-image"
+        ],
+        "heartbeat": {
+          "every": "30m",
+          "activeHours": {
+            "start": "00:00",
+            "end": "24:00",
+            "timezone": "Asia/Calcutta"
+          },
+          "model": "anthropic/claude-3-5-haiku-20241022",
+          "prompt": "Read HEARTBEAT.md. Follow it strictly. If nothing needs attention, reply HEARTBEAT_OK."
+        },
+        "identity": {
+          "name": "Jony"
+        },
+        "groupChat": {
+          "mentionPatterns": [
+            "@jony",
+            "@designer",
+            "jony"
           ]
         }
       }
@@ -282,184 +345,62 @@
     {
       "agentId": "richard",
       "match": {
-        "channel": "discord",
-        "accountId": "richard"
-      }
-    },
-    {
-      "agentId": "monica",
-      "match": {
-        "channel": "discord",
-        "accountId": "monica"
-      }
-    },
-    {
-      "agentId": "jared",
-      "match": {
-        "channel": "discord",
-        "accountId": "jared"
-      }
-    },
-    {
-      "agentId": "erlich",
-      "match": {
-        "channel": "discord",
-        "accountId": "erlich"
-      }
-    },
-    {
-      "agentId": "gilfoyle",
-      "match": {
-        "channel": "discord",
-        "accountId": "gilfoyle"
-      }
-    },
-    {
-      "agentId": "dinesh",
-      "match": {
-        "channel": "discord",
-        "accountId": "dinesh"
-      }
-    },
-    {
-      "agentId": "bighead",
-      "match": {
-        "channel": "discord",
-        "accountId": "bighead"
+        "channel": "telegram",
+        "accountId": "piedpiper"
       }
     }
   ],
   "commands": {
     "native": "auto",
-    "nativeSkills": "auto"
+    "nativeSkills": "auto",
+    "restart": true,
+    "ownerDisplay": "raw"
   },
   "channels": {
-    "discord": {
+    "telegram": {
       "enabled": true,
-      "groupPolicy": "allowlist",
-      "dmPolicy": "allowlist",
-      "allowFrom": [],
-      "dm": {
-        "enabled": true
+      "dmPolicy": "pairing",
+      "groups": {
+        "-1003820359617": {
+          "requireMention": true
+        }
       },
+      "groupPolicy": "allowlist",
+      "streaming": "partial",
       "accounts": {
-        "richard": {
-          "name": "Richard Hendricks",
+        "piedpiper": {
+          "name": "Pied Piper",
           "enabled": true,
-          "token": "${DISCORD_RICHARD_TOKEN}",
-          "groupPolicy": "allowlist",
-          "guilds": {
-            "1472959354973065453": {
-              "channels": {
-                "1473586144611401729": {
-                  "allow": true,
-                  "requireMention": false
-                }
-              }
-            }
-          }
+          "dmPolicy": "allowlist",
+          "botToken": "8749516473:AAExxR6r2SOhtdQ9RxuK2cdRcHLPG3b0yG4",
+          "allowFrom": [
+            "6108540147"
+          ],
+          "groupPolicy": "open",
+          "streaming": "partial"
         },
-        "monica": {
-          "name": "Monica Hall",
-          "enabled": true,
-          "token": "${DISCORD_MONICA_TOKEN}",
-          "groupPolicy": "allowlist",
-          "guilds": {
-            "1472959354973065453": {
-              "channels": {
-                "1473586144611401729": {
-                  "allow": true
-                }
-              }
-            }
-          }
-        },
-        "jared": {
-          "name": "Jared Dunn",
-          "enabled": true,
-          "token": "${DISCORD_JARED_TOKEN}",
-          "groupPolicy": "allowlist",
-          "guilds": {
-            "1472959354973065453": {
-              "channels": {
-                "1473586144611401729": {
-                  "allow": true
-                }
-              }
-            }
-          }
-        },
-        "erlich": {
-          "name": "Erlich Bachman",
-          "enabled": true,
-          "token": "${DISCORD_ERLICH_TOKEN}",
-          "groupPolicy": "allowlist",
-          "guilds": {
-            "1472959354973065453": {
-              "channels": {
-                "1473586144611401729": {
-                  "allow": true,
-                  "requireMention": false
-                }
-              }
-            }
-          }
-        },
-        "gilfoyle": {
-          "name": "Bert Gilfoyle",
-          "enabled": true,
-          "token": "${DISCORD_GILFOYLE_TOKEN}",
-          "groupPolicy": "allowlist",
-          "guilds": {
-            "1472959354973065453": {
-              "channels": {
-                "1473586144611401729": {
-                  "allow": true,
-                  "requireMention": false
-                }
-              }
-            }
-          }
-        },
-        "dinesh": {
-          "name": "Dinesh Chugtai",
-          "enabled": true,
-          "token": "${DISCORD_DINESH_TOKEN}",
-          "groupPolicy": "allowlist",
-          "guilds": {
-            "1472959354973065453": {
-              "channels": {
-                "1473586144611401729": {
-                  "allow": true,
-                  "requireMention": false
-                }
-              }
-            }
-          }
-        },
-        "bighead": {
-          "name": "Big Head",
-          "enabled": true,
-          "token": "${DISCORD_BIGHEAD_TOKEN}",
-          "groupPolicy": "allowlist",
-          "guilds": {
-            "1472959354973065453": {
-              "channels": {
-                "1473586144611401729": {
-                  "allow": true,
-                  "requireMention": false
-                }
-              }
-            }
-          }
+        "default": {
+          "dmPolicy": "allowlist",
+          "allowFrom": [
+            "6108540147"
+          ],
+          "groupPolicy": "open",
+          "streaming": "partial"
         }
       }
+    },
+    "discord": {
+      "enabled": false,
+      "groupPolicy": "allowlist",
+      "streaming": "off"
     }
   },
   "gateway": {
     "mode": "local",
     "controlUi": {
       "allowedOrigins": [
+        "https://firms-lesson-opened-bids.trycloudflare.com",
+        "https://openclaw-saas-hazel.vercel.app",
         "http://localhost:3000"
       ],
       "dangerouslyDisableDeviceAuth": true
@@ -472,6 +413,9 @@
   "plugins": {
     "entries": {
       "discord": {
+        "enabled": false
+      },
+      "telegram": {
         "enabled": true
       }
     }
