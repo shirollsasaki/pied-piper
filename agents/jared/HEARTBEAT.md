@@ -71,7 +71,7 @@ curl -s -X PUT http://localhost:3005/api/tasks/<id> \
 
 If you have completed all tasks above and have nothing to do:
 
-1. Check `/Users/namanshiroha/.openclaw/shared/MEMORY.md` for current priorities and blockers
+1. Check `~/.openclaw/shared/MEMORY.md` for current priorities and blockers
 2. Message Richard via `sessions_send` asking for your next assignment
 3. If Richard is unavailable, self-assign based on your domain (see below)
 4. **NEVER reply HEARTBEAT_OK with no action taken. Always find productive work.**

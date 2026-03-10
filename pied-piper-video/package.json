@@ -1,0 +1,18 @@
+{
+  "name": "pied-piper-video",
+  "version": "1.0.0",
+  "description": "Pied Piper - Fully Autonomous Part 2",
+  "scripts": {
+    "start": "npx remotion studio",
+    "render": "npx remotion render PiedPiper out/pied-piper-part2.mp4 --codec=h264"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@remotion/cli": "^4.0.434",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "remotion": "^4.0.434"
+  }
+}

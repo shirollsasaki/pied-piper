@@ -13,7 +13,37 @@
   "agents": {
     "defaults": {
       "memorySearch": {
-        "enabled": false
+        "enabled": true,
+        "provider": "openai",
+        "model": "text-embedding-3-small",
+        "remote": {
+          "batch": {
+            "enabled": true,
+            "concurrency": 2
+          }
+        },
+        "sync": {
+          "watch": true
+        },
+        "query": {
+          "hybrid": {
+            "enabled": true,
+            "vectorWeight": 0.7,
+            "textWeight": 0.3,
+            "mmr": {
+              "enabled": true,
+              "lambda": 0.7
+            },
+            "temporalDecay": {
+              "enabled": true,
+              "halfLifeDays": 30
+            }
+          }
+        },
+        "cache": {
+          "enabled": true,
+          "maxEntries": 50000
+        }
       },
       "compaction": {
         "mode": "safeguard"
@@ -24,7 +54,7 @@
       {
         "id": "richard",
         "name": "Richard Hendricks",
-        "workspace": "/Users/namanshiroha/.openclaw/richard",
+        "workspace": "${HOME}/.openclaw/richard",
         "model": {
           "primary": "anthropic/claude-sonnet-4-5-20250929"
         },
@@ -37,7 +67,7 @@
           "gog"
         ],
         "heartbeat": {
-          "every": "60m",
+          "every": "15m",
           "activeHours": {
             "start": "00:00",
             "end": "24:00",
@@ -71,7 +101,7 @@
       {
         "id": "monica",
         "name": "Monica Hall",
-        "workspace": "/Users/namanshiroha/.openclaw/monica",
+        "workspace": "${HOME}/.openclaw/monica",
         "model": {
           "primary": "anthropic/claude-sonnet-4-5-20250929"
         },
@@ -88,7 +118,7 @@
           "gog"
         ],
         "heartbeat": {
-          "every": "60m",
+          "every": "30m",
           "activeHours": {
             "start": "00:00",
             "end": "24:00",
@@ -111,9 +141,9 @@
       {
         "id": "jared",
         "name": "Jared Dunn",
-        "workspace": "/Users/namanshiroha/.openclaw/jared",
+        "workspace": "${HOME}/.openclaw/jared",
         "model": {
-          "primary": "anthropic/claude-sonnet-4-5-20250929"
+          "primary": "anthropic/claude-opus-4-20250514"
         },
         "skills": [
           "social-content",
@@ -131,7 +161,7 @@
           "gog"
         ],
         "heartbeat": {
-          "every": "60m",
+          "every": "30m",
           "activeHours": {
             "start": "00:00",
             "end": "24:00",
@@ -154,7 +184,7 @@
       {
         "id": "erlich",
         "name": "Erlich Bachman",
-        "workspace": "/Users/namanshiroha/.openclaw/erlich",
+        "workspace": "${HOME}/.openclaw/erlich",
         "model": {
           "primary": "anthropic/claude-sonnet-4-5-20250929"
         },
@@ -170,7 +200,7 @@
           "gog"
         ],
         "heartbeat": {
-          "every": "60m",
+          "every": "30m",
           "activeHours": {
             "start": "00:00",
             "end": "24:00",
@@ -192,7 +222,7 @@
       {
         "id": "gilfoyle",
         "name": "Bert Gilfoyle",
-        "workspace": "/Users/namanshiroha/.openclaw/gilfoyle",
+        "workspace": "${HOME}/.openclaw/gilfoyle",
         "model": {
           "primary": "anthropic/claude-sonnet-4-5-20250929"
         },
@@ -229,7 +259,7 @@
       {
         "id": "dinesh",
         "name": "Dinesh Chugtai",
-        "workspace": "/Users/namanshiroha/.openclaw/dinesh",
+        "workspace": "${HOME}/.openclaw/dinesh",
         "model": {
           "primary": "anthropic/claude-sonnet-4-5-20250929"
         },
@@ -266,9 +296,9 @@
       {
         "id": "bighead",
         "name": "Big Head",
-        "workspace": "/Users/namanshiroha/.openclaw/bighead",
+        "workspace": "${HOME}/.openclaw/bighead",
         "model": {
-          "primary": "anthropic/claude-sonnet-4-5-20250929"
+          "primary": "anthropic/claude-opus-4-20250514"
         },
         "skills": [
           "x-research",
@@ -301,9 +331,9 @@
       {
         "id": "jony",
         "name": "Jony Ive",
-        "workspace": "/Users/namanshiroha/.openclaw/jony",
+        "workspace": "${HOME}/.openclaw/jony",
         "model": {
-          "primary": "anthropic/claude-sonnet-4-5-20250929"
+          "primary": "anthropic/claude-opus-4-20250514"
         },
         "skills": [
           "design-generator",
@@ -311,7 +341,7 @@
           "feature-image"
         ],
         "heartbeat": {
-          "every": "30m",
+          "every": "60m",
           "activeHours": {
             "start": "00:00",
             "end": "24:00",

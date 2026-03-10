@@ -184,7 +184,7 @@ Reply: `HEARTBEAT_OK`
 
 If you have completed all tasks above and have nothing to do:
 
-1. Check `/Users/namanshiroha/.openclaw/shared/MEMORY.md` for current priorities and blockers
+1. Check `~/.openclaw/shared/MEMORY.md` for current priorities and blockers
 2. Self-assign from highest-priority unassigned work in the task queue
 3. If no unassigned tasks exist, create new high-value work based on current product priorities
 4. **NEVER reply HEARTBEAT_OK with no action taken. Always find productive work.**

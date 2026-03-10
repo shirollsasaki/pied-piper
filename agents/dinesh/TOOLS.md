@@ -1,40 +1,40 @@
-# TOOLS.md - Local Notes
+# TOOLS.md — Dinesh's Research Toolkit
 
-Skills define _how_ tools work. This file is for _your_ specifics — the stuff that's unique to your setup.
+## Skills Available
 
-## What Goes Here
+Located in `~/.openclaw/dinesh/skills/`:
 
-Things like:
+- `product-trend-researcher.md` — Market intelligence, trend analysis
+- `product-feedback-synthesizer.md` — User feedback synthesis
+- `support-analytics-reporter.md` — Data analysis, metrics reporting
+- `research-playbook/` — Research methodology and workflows
+- `x-research/` — X/Twitter research for real-time sentiment
 
-- Camera names and locations
-- SSH hosts and aliases
-- Preferred voices for TTS
-- Speaker/room names
-- Device nicknames
-- Anything environment-specific
+## Research Tools
 
-## Examples
+- `web_search` — Brave Search for broad research queries
+- `web_fetch` — Extract content from URLs (competitor sites, blog posts, docs)
+- `node ~/.openclaw/scripts/ph-discover.mjs` — Product Hunt discovery
+- `node ~/.openclaw/scripts/hn-discover.mjs` — Hacker News discovery
+- `node ~/.openclaw/scripts/ih-discover.mjs` — Indie Hackers discovery
+- `node ~/.openclaw/scripts/li-lookup.mjs` — LinkedIn profile lookup
 
-```markdown
-### Cameras
+## Preferences
 
-- living-room → Main area, 180° wide angle
-- front-door → Entrance, motion-triggered
+- Save prospect research to `planning-artifacts/retainer-prospects.md`
+- Save competitor intel to `planning-artifacts/` (named by topic)
+- Save competitor analysis to `folio-competitor-research.md`
+- Signal format: `SIGNAL: [HIGH/MED/LOW] | [Topic] | [Summary] | [Source URL]`
+- Always include source URLs in every signal
 
-### SSH
+## Research Rotation (Folio Focus)
 
-- home-server → 192.168.1.100, user: admin
+1. **Competitors:** Linktree, Carrd, About.me, Read.cv, Super.so, Wix, Squarespace
+2. **Market signals:** AI website generator launches, LinkedIn API changes, portfolio builder trends
+3. **User sentiment:** Reddit threads, X posts, Product Hunt comments about portfolio tools
+4. **Prospect intel:** Founders who need marketing help (for retainer service)
 
-### TTS
+## Credentials
 
-- Preferred voice: "Nova" (warm, slightly British)
-- Default speaker: Kitchen HomePod
-```
-
-## Why Separate?
-
-Skills are shared. Your setup is yours. Keeping them apart means you can update skills without losing your notes, and share skills without leaking your infrastructure.
-
----
-
-Add whatever helps you do your job. This is your cheat sheet.
+- No direct API keys (uses web_search and web_fetch)
+- LinkedIn lookup via `li-lookup.mjs` script

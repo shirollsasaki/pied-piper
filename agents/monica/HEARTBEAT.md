@@ -35,7 +35,7 @@ curl -s -X PUT http://localhost:3005/api/tasks/<id> \
 ### 3. Content Pipeline (As Assigned)
 - Draft social content when Richard/Naman requests
 - Topics: Folio, After App, new products
-- Platform focus: X threads, LinkedIn posts, Reddit (draft only per PAUSED status)
+- Platform focus: X threads (@shirollsasaki, ACTIVE), LinkedIn posts, Reddit
 - **Use `/launch-content <product>` skill** for launch packages (auto-generates 20+ hooks, multi-platform content)
 
 ### 4. Respond to Inbound
@@ -68,7 +68,7 @@ curl -s -X PUT http://localhost:3005/api/tasks/<id> \
 
 If you have completed all tasks above and have nothing to do:
 
-1. Check `/Users/namanshiroha/.openclaw/shared/MEMORY.md` for current priorities and blockers
+1. Check `~/.openclaw/shared/MEMORY.md` for current priorities and blockers
 2. Message Richard via `sessions_send` asking for your next assignment
 3. If Richard is unavailable, self-assign based on your domain (see below)
 4. **NEVER reply HEARTBEAT_OK with no action taken. Always find productive work.**
