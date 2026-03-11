@@ -73,7 +73,7 @@
             "end": "24:00",
             "timezone": "Asia/Calcutta"
           },
-          "model": "anthropic/claude-3-5-haiku-20241022",
+          "model": "anthropic/claude-haiku-4-5-20251001",
           "prompt": "Read HEARTBEAT.md. Follow it strictly. If nothing needs attention, reply HEARTBEAT_OK."
         },
         "identity": {
@@ -124,7 +124,7 @@
             "end": "24:00",
             "timezone": "Asia/Calcutta"
           },
-          "model": "anthropic/claude-3-5-haiku-20241022",
+          "model": "anthropic/claude-haiku-4-5-20251001",
           "prompt": "Read HEARTBEAT.md. Follow it strictly. If nothing needs attention, reply HEARTBEAT_OK."
         },
         "identity": {
@@ -167,7 +167,7 @@
             "end": "24:00",
             "timezone": "Asia/Calcutta"
           },
-          "model": "anthropic/claude-3-5-haiku-20241022",
+          "model": "anthropic/claude-haiku-4-5-20251001",
           "prompt": "Read HEARTBEAT.md. Follow it strictly. If nothing needs attention, reply HEARTBEAT_OK."
         },
         "identity": {
@@ -206,7 +206,7 @@
             "end": "24:00",
             "timezone": "Asia/Calcutta"
           },
-          "model": "anthropic/claude-3-5-haiku-20241022",
+          "model": "anthropic/claude-haiku-4-5-20251001",
           "prompt": "Read HEARTBEAT.md. Follow it strictly. If nothing needs attention, reply HEARTBEAT_OK."
         },
         "identity": {
@@ -243,7 +243,7 @@
             "end": "24:00",
             "timezone": "Asia/Calcutta"
           },
-          "model": "anthropic/claude-3-5-haiku-20241022",
+          "model": "anthropic/claude-haiku-4-5-20251001",
           "prompt": "Read HEARTBEAT.md. Follow it strictly. If nothing needs attention, reply HEARTBEAT_OK."
         },
         "identity": {
@@ -280,7 +280,7 @@
             "end": "24:00",
             "timezone": "Asia/Calcutta"
           },
-          "model": "anthropic/claude-3-5-haiku-20241022",
+          "model": "anthropic/claude-haiku-4-5-20251001",
           "prompt": "Read HEARTBEAT.md. Follow it strictly. If nothing needs attention, reply HEARTBEAT_OK."
         },
         "identity": {
@@ -314,7 +314,7 @@
             "end": "24:00",
             "timezone": "Asia/Calcutta"
           },
-          "model": "anthropic/claude-3-5-haiku-20241022",
+          "model": "anthropic/claude-haiku-4-5-20251001",
           "prompt": "Read HEARTBEAT.md. Follow it strictly. If nothing needs attention, reply HEARTBEAT_OK."
         },
         "identity": {
@@ -347,7 +347,7 @@
             "end": "24:00",
             "timezone": "Asia/Calcutta"
           },
-          "model": "anthropic/claude-3-5-haiku-20241022",
+          "model": "anthropic/claude-haiku-4-5-20251001",
           "prompt": "Read HEARTBEAT.md. Follow it strictly. If nothing needs attention, reply HEARTBEAT_OK."
         },
         "identity": {
